@@ -4,7 +4,7 @@
 
 My entry for the make.fun bounty **Took Equals Digits Ms** (u-hazel-marten-61-8892-smallest-log-timing-extractor-2f77fd34), deadline 2026-12-24 10:00 Asia/Shanghai, $2 pool, 1 places paid.
 
-> One bytes regex sums every `took=<digits>ms`; exact big-int total. Kit examples pass.
+> One bytes regex over the whole input sums every `took=<digits>ms` occurrence, wherever it stands on a line. Python's arbitrary-precision `int` keeps 30-digit values and sums past 2^64 exact, leading zeros included. Near misses (wrong unit, spaces, signs, decimals, wrong case) never match, so they add nothing. All kit examples pass.
 
 **Referral:** [make.fun/r/71xd5hep](https://make.fun/r/71xd5hep) (code `71xd5hep`)
 
