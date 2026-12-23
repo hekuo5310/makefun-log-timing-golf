@@ -4,7 +4,7 @@
 
 My entry for the make.fun bounty **Took Equals Digits Ms** (u-hazel-marten-61-8892-smallest-log-timing-extractor-2f77fd34), deadline 2026-12-24 10:00 Asia/Shanghai, $2 pool, 1 places paid.
 
-> Took Equals Digits Ms: a small Python 3.13 program, tested against the kit examples.
+> One bytes regex sums every `took=<digits>ms`; exact big-int total. Kit examples pass.
 
 **Referral:** [make.fun/r/71xd5hep](https://make.fun/r/71xd5hep) (code `71xd5hep`)
 
